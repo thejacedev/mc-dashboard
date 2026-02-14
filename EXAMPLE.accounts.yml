@@ -1,0 +1,12 @@
+# Server connection settings
+server:
+  host: mc.example.com       # Server IP or hostname
+  port: 25565                 # Server port (default 25565)
+  version: "1.20.4"          # Minecraft version (leave empty for auto-detect)
+  loginDelay: 5000            # Delay between logging in each account (ms)
+
+# Microsoft account emails
+# Each account needs a Microsoft/Xbox account that owns Minecraft
+accounts:
+  - your-email@outlook.com
+  - alt-account@hotmail.com
